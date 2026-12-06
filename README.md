@@ -138,29 +138,67 @@ The process also needs clear rules for handling information after it enters the 
 Through this project, I learned the importance of:
 
 **Planning the process**: Understanding how information should move through the workflow before setting up the automation.
+
 **Accurate data mapping**: Making sure form responses are transferred to the correct spreadsheet columns.
+
 **Consistent data formatting**: Using clear formatting rules to make records easier to review.
+
 **Incomplete information handling**: Making missing details visible rather than leaving them unexplained.
+
 **Duplicate review**: Keeping potential duplicate records visible until they have been checked.
+
 **Human judgement**: Flagging situations such as missing consent instead of making assumptions.
+
 **Ongoing maintenance**: Reviewing the workflow and tracker as administrative requirements change.
 
 **My key takeaway**: Automation can make data capture more consistent, but reliable administration still depends on clear procedures, accurate records, and careful human review.
 
 ## 7. Tools Used
 
-- Google Forms — enquiry intake
-- Zapier — workflow automation
-- Google Sheets — central discovery call tracker
+This project used three tools to build and test the discovery call intake workflow.
+
+**Google Forms** — Collects discovery call enquiries through an online form.
+
+**Zapier** — Connects Google Forms to Google Sheets and transfers new submission data automatically.
+
+**Google Sheets** — Stores incoming enquiries in a central Discovery Call Tracker and supports manual data review.
 
 ## 8. Project Scope
 
-This project focused only on the **Form → Zapier → Sheet** workflow.
+This project focused on building and testing a basic Google Forms → Zapier → Google Sheets intake workflow for a fictional coaching business.
 
-It did not include AI processing, automatic email replies, scheduling links, or CRM integrations.
+## Included in the project  
 
-Duplicate identification and data cleaning were handled through review rather than fully automated decision-making.
+Capturing new discovery call form submissions.
+
+Transferring submitted information to Google Sheets automatically.
+
+Creating a new row in the Discovery Call Tracker.
+
+Assigning default New lead status and Not Checked duplicate status.
+
+Reviewing sample records for inconsistent formatting, missing information, duplicate submissions, and missing contact consent.
+
+Recording data quality issues through manual review.
+
+## Outside the project scope 
+
+The workflow did not include:
+
+AI-powered data processing.
+
+Automatic email replies or follow-up messages.
+
+Calendar integration or discovery call scheduling.
+
+CRM integration.
+
+Fully automated duplicate detection.
+
+Automated data cleaning or consent decisions.
+
+Duplicate identification, data standardisation, and consent review were handled manually after submission. Zapier was used for data transfer, not for making administrative decisions.
 
 ---
 
-*This project demonstrates my approach to administrative workflow organisation, data accuracy, duplicate review, and practical automation using a beginner-friendly tool stack.*
+*This project demonstrates a basic administrative intake workflow supported by automation, with human review retained for data quality and follow-up decisions.*
